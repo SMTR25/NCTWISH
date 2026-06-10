@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>NCT WISH - Official Fan Site</title>
+    <link href="https://fonts.googleapis.com/css2?family=ZCOOL+QingKe+HuangYou&family=ZCOOL+KuaiLe&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <div class="nav-brand">
+                <h1>NCT WISH</h1>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link active">首页</a></li>
+                <li><a href="#members" class="nav-link">成员</a></li>
+                <li><a href="#merchandise" class="nav-link">周边</a></li>
+                <li><a href="#stage" class="nav-link">舞台欣赏</a></li>
+                <li><a href="#mv" class="nav-link">MV作品</a></li>
+                <li><a href="#fanvideos" class="nav-link">安利视频</a></li>
+                <li><a href="#messages" class="nav-link">留言板</a></li>
+            </ul>
+            <div class="mobile-menu-btn">☰</div>
+        </div>
+    </nav>
+
+    <!-- 首页横幅 -->
+    <section id="home" class="hero">
+        <div class="collage-decorations">
+            <img src="images/collage1.jpg" alt="" class="collage-item collage-1">
+            <img src="images/collage2.jpg" alt="" class="collage-item collage-2">
+            <img src="images/collage3.jpg" alt="" class="collage-item collage-3">
+            <img src="images/collage4.jpg" alt="" class="collage-item collage-4">
+            <img src="images/collage5.jpg" alt="" class="collage-item collage-5">
+        </div>
+        <div class="hero-content">
+            <h2 class="hero-title">NCT WISH</h2>
+            <p class="hero-subtitle">WISH FOR OUR WISH</p>
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <span class="stat-number">6</span>
+                    <span class="stat-label">Members</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">2024</span>
+                    <span class="stat-label">Debut Year</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">∞</span>
+                    <span class="stat-label">Wishes</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 团体美照 -->
+    <section id="group-photos" class="group-photos-section">
+        <div class="container">
+            <h2 class="section-title">GROUP PHOTOS</h2>
+            <p class="section-desc">Group Gallery</p>
+            
+            <!-- 轮播容器 -->
+            <div class="carousel-container" id="carousel-container">
+                <!-- 左箭头 -->
+                <button class="carousel-arrow prev-arrow" id="carousel-prev">
+                    <span>❮</span>
+                </button>
+                
+                <!-- 轮播轨道 -->
+                <div class="carousel-track" id="carousel-track">
+                    <!-- JS 动态渲染 -->
+                </div>
+                
+                <!-- 右箭头 -->
+                <button class="carousel-arrow next-arrow" id="carousel-next">
+                    <span>❯</span>
+                </button>
+            </div>
+            
+            <!-- 滑动指示器 -->
+            <div class="carousel-indicators" id="carousel-indicators"></div>
+        </div>
+    </section>
+
+    <!-- 成员介绍 -->
+    <section id="members" class="members-section">
+        <div class="container">
+            <h2 class="section-title">成员介绍</h2>
+            <p class="section-desc">Meet Our Members</p>
+            <div class="members-grid" id="members-container"></div>
+        </div>
+    </section>
+
+    <!-- 周边商品 -->
+    <section id="merchandise" class="merchandise-section">
+        <div class="container">
+            <h2 class="section-title">官方周边</h2>
+            <p class="section-desc">Official Merchandise</p>
+            <div class="merchandise-grid" id="merchandise-container"></div>
+        </div>
+    </section>
+
+    <!-- 舞台欣赏 -->
+    <section id="stage" class="stage-section">
+        <div class="container">
+            <h2 class="section-title">舞台欣赏</h2>
+            <p class="section-desc">Stage Performance</p>
+            
+            <!-- 视频播放器 -->
+            <div class="video-player-wrapper">
+                <video id="stage-video" controls poster="images/stage-poster.jpg">
+                    <source src="videos/stage-performance.mp4" type="video/mp4">
+                    您的浏览器不支持视频播放。
+                </video>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- MV作品 -->
+    <section id="mv" class="mv-section">
+        <!-- 装饰层 -->
+        <div class="mv-decorations">
+            <!-- 线条装饰 -->
+            <div class="deco-line deco-line-1"></div>
+            <div class="deco-line deco-line-2"></div>
+            <!-- 虚线框 -->
+            <div class="deco-dashed-box"></div>
+            <!-- 贴纸装饰 -->
+            <img src="images/sticker-bow.png" alt="" class="mv-sticker sticker-bow">
+            <img src="images/sticker-sakura.png" alt="" class="mv-sticker sticker-sakura">
+            <img src="images/sticker-stars.png" alt="" class="mv-sticker sticker-stars">
+            <img src="images/sticker-camera.png" alt="" class="mv-sticker sticker-camera">
+            <img src="images/sticker-phone.png" alt="" class="mv-sticker sticker-phone">
+            <img src="images/sticker-guitar.png" alt="" class="mv-sticker sticker-guitar">
+            <img src="images/sticker-candle.png" alt="" class="mv-sticker sticker-candle">
+            <img src="images/sticker-ccd.png" alt="" class="mv-sticker sticker-ccd">
+            <img src="images/sticker-carousel.png" alt="" class="mv-sticker sticker-carousel">
+        </div>
+        
+        <div class="container">
+            <h2 class="section-title">MV作品</h2>
+            <p class="section-desc">Music Videos</p>
+            <div class="mv-grid" id="mv-container"></div>
+        </div>
+    </section>
+
+    <!-- 安利视频 -->
+    <section id="fanvideos" class="videos-section">
+        
+        <div class="container">
+            <h2 class="section-title">安利视频</h2>
+            <p class="section-desc">Fan Recommendations</p>
+            <div class="videos-grid" id="videos-container"></div>
+        </div>
+    </section>
+
+    <!-- 粉丝留言 -->
+    <section id="messages" class="messages-section">
+        <div class="container">
+            <h2 class="section-title">留言板</h2>
+            <p class="section-desc">Leave Your Wishes</p>
+            <div class="message-form-container">
+                <form id="message-form">
+                    <div class="form-group">
+                        <label for="fan-name">你的昵称</label>
+                        <input type="text" id="fan-name" placeholder="请输入昵称" required maxlength="20">
+                    </div>
+                    <div class="form-group">
+                        <label for="message-content">想说的话</label>
+                        <textarea id="message-content" placeholder="写下你对NCT WISH的祝福..." rows="5" required maxlength="500"></textarea>
+                    </div>
+                    <button type="submit" class="btn-submit">发布留言</button>
+                </form>
+            </div>
+            <div class="message-stats-bar">
+                共 <strong id="message-count">0</strong> 条留言
+            </div>
+            <div class="messages-grid" id="messages-container"></div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <p>NCT WISH Fan Site</p>
+            </div>
+            <p class="footer-info">Made with 💚 for NCT WISH</p>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
